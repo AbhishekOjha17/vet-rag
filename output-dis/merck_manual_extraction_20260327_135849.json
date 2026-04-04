@@ -1,0 +1,51 @@
+{
+  "document_info": {
+    "title": "Merck Manual - Circulatory System",
+    "pages": "42-187",
+    "total_chunks": 0,
+    "total_sections": 1,
+    "total_tables": 0,
+    "total_images": 0
+  },
+  "hierarchy": {
+    "root": {
+      "section_id": "root",
+      "section_type": "document",
+      "title": "Merck Manual - Circulatory System",
+      "level": 0,
+      "page_start": 1,
+      "page_end": 1,
+      "parent_id": null,
+      "children": [],
+      "chunks": []
+    }
+  },
+  "chunks": {},
+  "tables": {},
+  "images": {},
+  "metadata": {
+    "extraction_date": "2026-03-27T13:58:49.161751",
+    "unstructured_config": {
+      "api_key": "ZpNeolIPDiWqHKKdO9QcGFmFyAVqWI",
+      "api_url": "https://api.unstructuredapp.io/general/v0/general",
+      "strategy": "hi_res",
+      "extract_images": true,
+      "extract_tables": true,
+      "chunking_strategy": "by_title",
+      "max_characters": 1500,
+      "overlap": 100,
+      "coordinates": true
+    },
+    "output_config": {
+      "output_dir": "./output",
+      "images_dir": "./output/images",
+      "tables_dir": "./output/tables"
+    },
+    "embeddings_placeholder_included": true,
+    "next_steps": [
+      "Run embedding generation script to populate embeddings_placeholder",
+      "Integrate with Neo4j for knowledge graph construction",
+      "Load chunks into vector database for RAG pipeline"
+    ]
+  }
+}

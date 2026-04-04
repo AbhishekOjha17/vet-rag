@@ -1,0 +1,9 @@
+qdrant-client
+transformers
+torch
+sentence-transformers
+neo4j
+google-generativeai
+streamlit
+pyyaml
+numpy

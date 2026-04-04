@@ -1,0 +1,1612 @@
+[
+  {
+    "type": "Title",
+    "element_id": "39136bddc5fd21f9ea824912bb411102",
+    "text": "CIRCULATORY SYSTEM",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "291c36c6968b23dcd60121828cd0fea3",
+    "text": "THE BLOOD AND LYMPHATICS",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "CodeSnippet",
+    "element_id": "370ec583835640fea234c5c9c05bfa13",
+    "text": "HEMATOPOIETIC SYSTEM INTRODUCTION 4 Red Blood Cells 4 White Blood Cells 5 Platelets 7 ANEMIA 7 Regenerative Anemias 9 Blood Loss Anemia 9 Hemolytic Anemia 10 Nonregenerative Anemias 12 Nutritional Deficiencies 12 Anemia of Chronic Disease 13 Renal Disease 13 Primary Bone Marrow Diseases 13 BLOOD GROUPS AND BLOOD TRANSFUSIONS 15 Blood Typing 16 Crossmatching 16 Blood Transfusions 17 Blood Substitutes 18 BLOOD PARASITES 18 Anaplasmosis 18 Babesiosis 21 Cytauxzoonosis · 23 Equine Granulocytic Ehrlichiosis 697 (GEN) Hemotropic Mycoplasmas 26 Feline Infectious Anemia 28 Old World Hepatozoonosis and American Canine Hepatozoonosis 29 Rickettsial Diseases 803 (GEN) Schistosomiasis 31 Theileriases 33 East Coast Fever 34 Tropical Theileriosis 35 Other Theileriases of Cattle 35 Ovine and Caprine Theileriases 35 Equine Theileriasis 35 Trypanosomiasis 35 Tsetse-transmitted Trypanosomiasis 35 Surra 38 Dourine 38 Chagas' Disease 38 Nonpathogenic Trypanosomes 40",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 1,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "77ca6156665275828221ea0b39d8f102",
+    "text": "2 CIRCULATORY SYSTEM",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b13d96db2a0d7e060c7411849abd8bfe",
+    "text": "BOVINE LEUKOSIS 743 (GEN)",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f537e7fa44175e09cb24013ac6e26802",
+    "text": "CANINE LYMPHOMA 40",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "58d86774e3dbeb568939c88f7505a6fb",
+    "text": "EQUINE INFECTIOUS ANEMIA 699 (GEN)",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b7d3c36953dfb6d6c332aa03cb31d0d3",
+    "text": "ERYTHROCYTOSIS AND POLYCYTHEMIA 43",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "c2cba0e26b44951da0804c2bc34a18d2",
+    "text": "FELINE LEUKEMIA VIRUS AND RELATED DISEASES 790 (GEN)",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "92419f925ba20412dc64302981ee584b",
+    "text": "HEMOSTATIC DISORDERS 44",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1a65ec636bffeaabcba1e5de22629738",
+    "text": "Coagulation Disorders 46 Platelet Disorders 46 Vascular Disorders 50 Coagulation Protein Disorders 51 Pathologic Thrombosis 54",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "92419f925ba20412dc64302981ee584b"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "9930904cef14186a14e27f58168917a9",
+    "text": "LEUKOCYTE DISORDERS 56",
+    "metadata": {
+      "is_extracted": "false",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5d5d4b70df608a0fced7bf7a103b8bde",
+    "text": "Physiology of Leukocytes 56 Blood Vascular System 56 Granulocytes 56 Monocytes 57 Lymphocytes 57 Leukogram Abnormalities 57 Specific Interpretive Leukogram Responses 59",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "9930904cef14186a14e27f58168917a9"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "aa133db71b91914d528d747ac9b62cfb",
+    "text": "LYMPHADENITIS AND LYMPHANGITIS 63",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b4bcb0d8ea81995e30d5b0c38a7e335b",
+    "text": "Caseous Lymphadenitis of Sheep and Goats 63 Corynebacterium pseudo tuberculosis Infection of Horses and Cattle 66 Epizootic Lymphangitis 639 (GEN) Melioidos.is 661 (GEN) Strangles 1453 (RES) Streptococcus porcinus Infection of Pigs 734 (GEN)",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "aa133db71b91914d528d747ac9b62cfb"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "dcf815afb848b674f11e2d9e7011135f",
+    "text": "THE HEART AND VESSELS",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "aa133db71b91914d528d747ac9b62cfb"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "4646a788afed4ad9d4527a09c871dc50",
+    "text": "CARDIOVASCULAR SYSTEM INTRODUCTION 67",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "497ce402c5cbfac28f0a4cce0f944bc8",
+    "text": "Abnormalities of the Cardiovascular System 70 Common Endpoints of Heart Disease 73 Heart Failure, Congestive Heart Failure, and the Failing Heart 73 Diagnosis of Cardiovascular Disease 73 Principles of Therapy 7 4 Common Therapeutic Agents 75",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "4646a788afed4ad9d4527a09c871dc50"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "3ad6fdef119e9659c2d10e5d94164ebb",
+    "text": "CONGENITAL AND INHERITED ANOMALIES 76",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "77ca6156665275828221ea0b39d8f102"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9c9d0c7b979822f95537f4f80e4f443f",
+    "text": "Outflow Tract Obstructions 78 Aortic Stenosis 78 Pulmonic Stenosis 78 Coarctation of the Aorta 79 Left-to-Right Shunts 79 Patent Ductus Arteriosus 79",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 2,
+      "filename": "n.pdf",
+      "parent_id": "3ad6fdef119e9659c2d10e5d94164ebb"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "a7056b1712977612acaeed33d96577a3",
+    "text": "Ventricular Septal Defects 81 Atrial Septal Defects 82 Right-to-Left Shunts 83 Tetralogy of Fallot 83 Other Cyanotic Heart Diseases 84 Conditions of the Atrioventricular Valves 84 Mitral Valve Dysplasia 84 Tricuspid Valve Dysplasia 84 Mitral Valve Stenosis 85 Vascular Ring Anomalies 85 Persistent Right �ortic Arch 85 Miscellaneous Congenital Cardiac Abnormalities 86 HEART DISEASE AND HEART FAILURE 87 Diagnosis 87 History and Signalrnent 87 Physical Examination 87 Radiography 91 Electrocardiography 92 Echocardiography 98 Cardiac Catheterization 99 Heart Failure 99 Systolic Dysfunction 99 Diastolic Dysfunction 100 Compensatory Mechanisms 100 Cardiac Biomarkers 101 Clinical Manifestations 101 Management 103 Specific Cardiac Diseases 112 MyxornatousAVValve Degeneration 112 Valvular Blood Cysts or Hematomas 115 Cardiomyopathies 115 Myocarditis 119 Other Causes of Myocardial Failure 120 Infective Endocarditis 121 Pericardial Disease 122 Systemic and Pulmonary Hypertension 125 Arterial Thromboembolism 126 HEARTWORM DISEASE 127 BOVINE HIGH-MOUNTAIN DISEASE 137 THROMBOSIS, EMBOLISM, AND ANEURYSM 141",
+    "metadata": {
+      "is_extracted": "true",
+      "text_as_html": "<table><tbody><tr><td colspan=\"2\">Ventricular Septal Defects 81</td></tr><tr><td colspan=\"2\">Atrial Septal Defects 82</td></tr><tr><td colspan=\"2\">Right-to-Left Shunts 83</td></tr><tr><td colspan=\"2\">Tetralogy of Fallot 83</td></tr><tr><td colspan=\"2\">Other Cyanotic Heart Diseases 84</td></tr><tr><td colspan=\"2\">Conditions of the Atrioventricular Valves 84</td></tr><tr><td colspan=\"2\">MitralValve Dysplasia 84</td></tr><tr><td colspan=\"2\">Tricuspid Valve Dysplasia 84</td></tr><tr><td colspan=\"2\">Mitral Valve Stenosis 85</td></tr><tr><td colspan=\"2\">Vascular Ring Anomalies 85</td></tr><tr><td colspan=\"2\">Persistent Right Aortic Arch 85</td></tr><tr><td colspan=\"2\">Miscellaneous Congenital Cardiac Abnormalities 86</td></tr><tr><td colspan=\"2\">HEART DISEASE AND HEART FAILURE 87</td></tr><tr><td>Diagnosis 87</td><td></td></tr><tr><td colspan=\"2\">History and Signalment 87</td></tr><tr><td colspan=\"2\">Physical Examination 87</td></tr><tr><td>Radiography 91</td><td></td></tr><tr><td colspan=\"2\">Electrocardiography 92</td></tr><tr><td colspan=\"2\">Echocardiography 98</td></tr><tr><td>Cardiac Catheterization 99</td><td></td></tr><tr><td colspan=\"2\">Heart Failure 99</td></tr><tr><td>Systolic Dysfunction 99</td><td></td></tr><tr><td colspan=\"2\">Diastolic Dysfunction 100</td></tr><tr><td>Compensatory Mechanisms 100</td><td></td></tr><tr><td>Cardiac Biomarkers 101</td><td></td></tr><tr><td colspan=\"2\">Clinical Manifestations 101</td></tr><tr><td colspan=\"2\">Management 103</td></tr><tr><td>SpecificCardiac Diseases 112</td><td></td></tr><tr><td>Myxomatous AV Valve Degeneration 112</td><td></td></tr><tr><td>Valvular Blood Cysts or Hematomas 115</td><td></td></tr><tr><td colspan=\"2\">Cardiomyopathies 115</td></tr><tr><td colspan=\"2\">Myocarditis 119</td></tr><tr><td colspan=\"2\">Other Causes of Myocardial Failure 120</td></tr><tr><td colspan=\"2\">Infective Endocarditis 121</td></tr><tr><td colspan=\"2\">Pericardial Disease 122</td></tr><tr><td>Systemic and Pulmonary Hypertension 125</td><td></td></tr><tr><td colspan=\"2\">Arterial Thromboembolism 126</td></tr><tr><td colspan=\"2\">HEARTWORM DISEASE 127</td></tr><tr><td colspan=\"2\">BOVINE HIGH-MOUNTAIN DISEASE 137</td></tr><tr><td>THROMBOSIS, EMBOLISM, AND ANEURYSM</td><td>141</td></tr></tbody></table>",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 3,
+      "filename": "n.pdf",
+      "parent_id": "3ad6fdef119e9659c2d10e5d94164ebb"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "e16cb34d972fd5bfd6fb2f567c751321",
+    "text": "CIRCULATORY SYSTEM",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 3,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "c5bd1025764a636b7ab2023a19e2b823",
+    "text": "3",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 3,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "06907daee97621d4d277d263c2e2d6d4",
+    "text": "4",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "da84b6299637f76af4c6204bc564447d",
+    "text": "HEMATOPOIETIC SYSTEM INTRODUCTION",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "326d3c9e3942c14fed025523a85dacb9",
+    "text": "HEMATOPOIETIC SYSTEM INTRODUCTION",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "da84b6299637f76af4c6204bc564447d"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ce54726b00c21a89e971dc02b5207f87",
+    "text": "Blood supplies cells with water, electro lytes, nutrients, and hormones and removes waste products. The cellular elements supply oxygen (RBCs), protect against foreign organisms and antigens (WBCs), and initiate coagulation (platelets). Because of the diversity of the hematopoietic system, its diseases are best discussed from a functional perspective. Function may be classified as either normal responses to abnormal situations ( eg, leukocytosis and left shift in response to inflammation) or primary abnormalities of the hematopoietic system ( eg, pancytopenia from marrow failure). Furthermore, abnormalities may be quantitative (ie, too many or too few cells) or qualitative (ie, abnormalities in function).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "326d3c9e3942c14fed025523a85dacb9"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "6987f6c2271c5bac281098879da7799a",
+    "text": "RED BLOOD CELLS",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "da84b6299637f76af4c6204bc564447d"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "97a7175d30047e92e15ce7734061e767",
+    "text": "The function of RBCs is to carry oxygen to the tissues at pressures sufficient to permit its rapid diffusion. This is accomplished through the following mechanisms: a carrier molecule, hemoglobin (Hgb ); a vehicle (RBC) capable of bringing the intact Hgb to the cellular level; and a metabolism geared to protect both the RBC and the Hgb from damage. Interference with synthesis or release ofHgb, production or survival of RBCs, or metabolism causes disease.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "fac9eeef68dc97216261df0e204312e2",
+    "text": "Hgb is a complex molecule, formed of four heme units attached to four globins (two a and two f3 globins ). Iron is added in the last step by the ferrochelatase enzyme. Interference with the normal production of heme or globin leads to anemia. Causes include copper or iron deficiency and lead poisoning. Hemoglobinopathies such as thalassemias and sickle cell anemia, important genetic diseases of people, have not been seen in other animals. In these diseases, the production of globins ( a or f3 or both) does not balance heme production, and the Hgb is not functional. The only known hemoglobinopathy of animals is porphyria. Although described in several species, it is most important as a cause of photosensitivity in cattle (seep 976).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "4e80ff455e987b35e9d134d2502d5ffb",
+    "text": "Red cell mass, and thus oxygen-carrying capacity, remains constant over time in healthy animals. Mature RBCs have a finite life span; their production and destruction must be carefully balanced, or disease ensues.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "598cda0204e4b5dbcca0e6d6f90ff134",
+    "text": "Erythropoiesis is regulated by erythropoi etin, which increases in the presence of hypoxia and regulates RBC production. In",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "0a138f6b423ce1b4bce2b1d2dc094e8d",
+    "text": "most species, the kidney is both the sensor organ and the major site of erythropoietin production, so chronic renal failure is associated with anemia. Erythropoietin acts on the marrow in concert with other humoral mediators to increase the number of stem cells entering RBC production, to shorten maturation time, and to cause early release of reticulocytes. Other factors that affect erythropoiesis are the supply of nutrients (eg, iron, folate, or vitamin B12) and cell-cell interactions between erythroid precursors, lymphoid cells, and other components of the hematopoietic microen vironment. Factors that may suppress erythropoiesis include chronic debilitating diseases and endocrine disorders (such as hypothyroidism or hyperestrogenism ).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "dae38e31941e0d7c4ef8b75e175a89ce",
+    "text": "1\\vo mechanisms exist for removal of senescent RBCs; both conserve the principal constituents of the cell for reuse. Removal of aged RBCs normally occurs by phagocytosis by the fixed macrophages of the spleen. As the RBC ages it may change antigenically,acquiringsenescentantigens and losing its flexibility due to impaired ATP production. Both of these changes increase the risk that the cell will become trapped in the spleen and removed by macrophages. After phagocytosis and subsequent disruption of the cell membrane, Hgb is converted to heme and globin. Iron is released from the heme ni.oiety and either stored in the macrophage as ferritin or hemosiderin or released into the circulation for transport back to the marrow. The remaining heme is converted to bilirubin, which is released by the macrophages into the systemic circulation, where it complexes with albumin far transport to the hepato cytes; there, it is cor\\jugated and excreted into the bile. In extravascular hemolytic anemias, RBCs have a shortened life span, and the same mechanisms occur at an increased rate.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9eaa8b23a583a8a841af20541715345a",
+    "text": "Approximately 1 % ofnormal aging RBCs are hemolyzed in the circulation, and free Hgb is released. This is quickly converted to Hgb dimers that bind to haptoglobin and are transported to the liver, where they are metabolized in the same manner as products from RBCs removed by phagocytosis. In intravascular hemolytic anemia, more RBCs are destroyed in the circulation (hemoglobinemia) than can be bound to haptoglobin. The excess Hgb and, therefore, iron are excreted in the urine (hemoglobinuria).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 4,
+      "filename": "n.pdf",
+      "parent_id": "6987f6c2271c5bac281098879da7799a"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "7c9cf08c8dfd277e2731c2bb45e3496d",
+    "text": "HEMATOPOIETIC SYSTEM INTRODUCTION",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "eaa695d47b62814d6facedf0b50bebf2",
+    "text": "5",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "886a72c3baa7b46761ae4fc0c5c059d8",
+    "text": "The principal metabolic pathway of RBC is glycolysis, and the main energy source in most species is glucose. Glucose enters the RBC by an insulin-independent mechanism, and most is metabolized to produce ATP and reduced nicotinamide adenine dinucleotide (NADH). The energy of ATP is used to maintain RBC membrane pumps so as to preseive shape and flexibility. The reducing potential of the NADH is utilized via the methemoglobin reductase pathway to maintain the iron in Hgb in its reduced form (Fe2•).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "eaa695d47b62814d6facedf0b50bebf2"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "eee76e5a2aa1f953c77283ef348022af",
+    "text": "The glucose not used in glycolysis is metabolized via a second pathway, the hexose monophosphate (HMP) shunt. No energy is produced via the HMP shunt; its principal effect is to maintain reducing potential in the form of reduced nicotina mide adenine dinucleotide phosphate (NADPH). In conjunction with the glutathione reductase/peroxidase system, NADPH maintains the sulfhydryl groups of globin in their reduced state.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "eaa695d47b62814d6facedf0b50bebf2"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "35b7787f1b4fb5cf383ac4df4df01f4d",
+    "text": "Some disorders are the direct result of abnormal RBC metabolism and interference with glycolysis. Inherited deficiency of pyruvate kinase, a key glycolytic enzyme, causes ATP deficiency, which leads to reduced RBC life span and hemolytic anemia. Excessive oxidant stress may overload the protective HMP shunt or methemoglobin reductase pathways, causing Heinz body hemolysis or methemo globin formation, respectively. Hemolytic anemia caused by a drug, such as acetamin ophen in cats, is an example of this mechanism. (See also ANEMIA, p 7.)",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "eaa695d47b62814d6facedf0b50bebf2"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7fe3fd8e10854ebc23ead5d644b4346e",
+    "text": "A decreased RBC mass (anemia) may be caused by blood loss, hemolysis, or decreased production. In acute blood loss anemia, RBCs are lost, but mortality is usually related to loss of circulating volume rather than to loss of RBC. Iron is the limiting factor in chronic blood loss. Hemolysis may be caused by toxins, infectious agents, congenital abnormali ties, or antibodies directed against RBC membrane antigens. Decreased RBC production may result from primary marrow diseases ( eg, aplastic anemia, hematopoietic malignancy, or myelofibro sis) or from other causes such as renal failure, drugs, toxins, or antibodies directed against RBC precursors. Malignancy of RBCs or their precursors maybe acute (eg, erythroleukemia) or chronic (eg, polycythemia vera). Animals with erythroleukemia are anemic despite having a marrow filled with tubriblasts, whereas those with polycythemia vera have erythrocytosis.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "eaa695d47b62814d6facedf0b50bebf2"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "127cca292fd21f6589a98deee4cf52e6",
+    "text": "WHITE BLOOD CELLS",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "eaa695d47b62814d6facedf0b50bebf2"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ca61e0bd78c8f49dc04a55126348ee86",
+    "text": "Phagocytes: The principal function of phagocytes is to defend against invading microorganisms by ingesting and destroying them, thus contributing to cellular inflammatory responses. There are two types of phagocytes: mononuclear phagocytes and granulocytes. Mononuclear phagocytes arise primarily from the marrow and are released into the blood as mono cytes. They may circulate for hours to a few days before entering the tissues and differentiating to become macrophages. Granulocytes have a segmented nucleus and are classified according to their staining characteristics as neutrophils, eosinophils, or basophils. Neutrophils circulate for only a few hours before travelling to the tissues.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "127cca292fd21f6589a98deee4cf52e6"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5b1e1f436cb4a8a7df5c270c27bdae3d",
+    "text": "Five distinct stages in the process of phagocytosis have been identified: 1) attraction of phagocytes ( chemotaxis) to microorganisms, antigen-antibody complexes, and other mediators of inflammation; 2) attachment to the organism; 3) ingestion; 4) fusion of cell lysosomes with ingested microorganisms and bacterial killing; and 5) digestion. In addition, many phagocytes have other specialized functions. Monocytes form a link to the specific immune system by processing antigen for presentation to lymphocytes and by producing substances such as interleukin-!, which initiates fever and lymphocyte activation and stimulates early hematopoietic progenitors.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "127cca292fd21f6589a98deee4cf52e6"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d88d2905233db8cd8f1f51d15674e880",
+    "text": "Eosinophils, while having a role as phagocytes, also have more specific functions that include providing a defense against metazoan parasites and modulating the inflammatory process. They respond chemotactically to histamine, immune complexes, and eosinophil chemotactic factor of anaphylaxis, a substance released by degranulating mast cells. Basophils are not true phagocytes but contain large amounts of histamine and other mediators of inflammation. Eosinophilia and basophilia may be seen in response to systemic allergic reactions and invasion of tissues by parasites.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "127cca292fd21f6589a98deee4cf52e6"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "9d0f66017245686c9c6a6c522c06e7b8",
+    "text": "As with the RBCs, the production and circulating numbers of phagocytes are tightly regulated and controlled by various humoral factors, including colony-stimulating factors and interleukins. Unlike the RBCs, which remain circulating in the blood, the phagocytes use this compartment as a pathway to the tissues. Consequently, the number of phagocytes in the blood reflects circumstances in the tissues ( eg, inflamma tion) as well as the proliferative function of the bone marrow. The sensitivity with",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 5,
+      "filename": "n.pdf",
+      "parent_id": "127cca292fd21f6589a98deee4cf52e6"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "9c25134002571dfec233a8e5ef635ec2",
+    "text": "6",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "88356d4d475346be786ca4c824cc8df9",
+    "text": "HEMATOPOIETIC SYSTEM INTRODUCTION",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8cf8edb7b76aae44ddf8884a72015335",
+    "text": "which phagocytes reflect these conditions varies from species to species. Abnormal response, such as neutropenia from marrow failure, infections, drugs, or toxins, is likely to result in secondary bacterial infections. Some cases of \"idiopathic\" neutropenia in dogs may have an immune-mediated cause. Finally, phagocyte precursors may undergo malignant transformation, which results in acute or chronic myelogenous leukemia.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "cbff462d290656eb05233e570102a740",
+    "text": "Lymphocytes: Lymphocytes are responsible for both humoral and cellular immunity. Cells of the two branches of the immune system cannot be differentiated morphologically, but they differ in their dynamics of production and circulation. Lymphocyte production in mammals originates in the bone marrow. Some of the lymphocytes destined to be involved in cellular immunity migrate to the thymus and differentiate further under the influence of thymic hormones. These become T cells and are responsible for a variety of helper or cytotoxic immuno logic functions. Most circulating lympho cytes are T cells, but T cells are also present in the spleen and lymph nodes. The B cells migrate directly to organs without undergoing modification in the thymus and are responsible for humoral immunity (antibody production).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5bfe8e181140cdb2a51ebac7a6c0c226",
+    "text": "Thus, lymphoid organs have populations of both B and T lymphocytes. In the lymph nodes, follicular centers are primarily B cells, and parafollicular zones are primarily T cells. In the spleen, most of the lympho cytes of the red pulp are B cells, whereas those of the periarteriolar lymphoid sheaths are T cells. Close association ofT cells and B cells within lymphoid organs is essential • to immune function.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "84a7722e23db9cd8efa85aed2b7e3138",
+    "text": "Lymphocyte function in the cellular immune system features both afferent (receptor) and efferent (effector) compo nents. Long-lived T cells of the peripheral blood are the receptors. In response to antigens to which they have been previously sensitized, they leave the circulation and undergo blast transformation to form activated T cells, which in turn cause other T cells to undergo blast transformation, both locally and systemically. Stimulated T cells produce lymphokines with a wide range of activities, such as attraction and activation of neutrophils, macrophages, and lymphocytes.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3b3f46d793e527587fede57ebd7fbf02",
+    "text": "The humoral immune system is com posed ofB cells that produce antibodies of several classes. When sensitized B cells encounter antigen, they divide and differentiate into plasma cells that produce antibody. Therefore, each initially stimu-",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "58b61929357cd2c54c7ec0f23bde1fe6",
+    "text": "lated B cell produces a clone of plasma cells, all producing the same specific antibody.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "25052549242d7537286785c3b9a3f2b1",
+    "text": "Antibody molecules (immunoglobulins) fall into several classes, each with its own functional characteristics. For example, lgA is the principal antibody of respiratory and intestinal secretions, IgM is the first antibody produced in response to a newly recognized antigen, IgG is the principal antibody of the circulating blood, and IgE is the principal antibody involved in allergic reactions.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "2ca10eb3d48d5e51ba8b4a0510e52960",
+    "text": "Antibodies perform their function by combining with the specific antigens that stimulated their production. Antigen antibody complexes may be chemotactic for phagocytes, or they may activate complement, a process that produces both cell lysis and substances chemotactic for neutrophils and macrophages. In this manner, the humoral immune system is related to, and interacts with, the nonspe cific immune system.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "93d3cb872ae4cf48fc39e18f49a02281",
+    "text": "The humoral immune system also is related to both the nonspecific immune system and the cellular immune system in other ways. Both \"helper\" (CD4) and \"cytotoxic\" (CDS) T-cell classes have been described. Helper T cells recognize processed antigen and activate the humoral immune response. Cytotoxic T cells, after sensitization by antigen, are effector cells, which are especially important in antiviral immunity. Natural killer cells, which are a class of lymphocyte distinct from T cells and B cells, destroy foreign cells ( eg, neoplastic cells) even without prior sensitization. Antigen processing by macrophages precedes recognition of an antigen by lymphocytes. These complex processes are involved in routine surveil lance against neoplastic cells and recogni tion of \"self.\"",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "1ceffaefe6ab5a75df6d832eed5bad62",
+    "text": "Lymphocyte response in disease may be appropriate (activation of the immune system) or inappropriate (immune-mediated disease and lymphoproliferative malignan cies). (See also THE BIOLOGYOFTilE IMMUNE SYSTEM, p 811.) Immune-mediated disease results from failure of the immune system to recognize host tissues as self. For example, in immune-mediated hemolytic anemia, antibodies are produced against the host's own RBCs. Another inappropriate response of the immune system is allergy. In allergic individuals, IgE antibodies to allergens are bound to the surface ofbasophils and mast cells. When exposure to the allergen occurs, antigen-antibody complexes are formed, and degranulation of the mast cells and basophils releases vasoactive amines. Reaction to this may be mild ( as in urticaria or atopy) or life-threatening ( as in anaphylaxis ).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 6,
+      "filename": "n.pdf",
+      "parent_id": "88356d4d475346be786ca4c824cc8df9"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "0ab83ec159ce8ce2debc470db4aaee14",
+    "text": "ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "d044cb0f6d605c1913ddeeebcf04a712",
+    "text": "7",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "63c2f403fc433c2fb989eb58c6548956",
+    "text": "Lymphocytosis occurs in some species, especially the cat, as a response to epinephrine secretion. Atypical lympho cytes may be seen in the blood in response to antigenic stimulation ( eg, vaccination). Persistent lymphocytosis in cattle infected with bovine leukemia virus is a benign polyclonal increase in lymphocyte numbers. Lymphoproliferative malignancies include lymphomas and acute lymphoblastic and chronic lymphocytic leukemias. Lymphope nia may occur most commonly as a response to glucocorticoid secretion.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "d044cb0f6d605c1913ddeeebcf04a712"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "410cd0009afd0b692862370349493133",
+    "text": "PLATELETS",
+    "metadata": {
+      "is_extracted": "false",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "d044cb0f6d605c1913ddeeebcf04a712"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "5b4de7c228e5352de6dd41577c2db275",
+    "text": "Platelets form the initial hemostatic plug whenever hemorrhage occurs. They also are the source of phospholipid, which is needed for the interaction of coagulation factors to form a fibrin clot. Platelets are produced in the bone marrow from megakaryocytes, under the influence of thrombopoietin. Platelet production begins with invagination of the megakaryocyte cell membrane and the formation of cytoplas mic channels and islands. The cytoplasmic islands produce platelets by fragmentation from the megakaryocyte.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b4ed09a1d257c5017822b289e76db936",
+    "text": "Mature circulating platelets are packed with dense granules containing ATP, adenosine diphosphate (ADP), and calcium, as well as serotonin, lysosomes, glycogen, mitochondria, and an intracellular canalicu lar system. The mitochondria and glycogen are involved in energy production, and the canalicular system serves both as a transport system for granule components and as a source ofphospholipid, which is found in high concentration in the membrane lining of the canals.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "541561ffb81a88c57ee01bfab6f549bb",
+    "text": "When vessel walls are damaged, collagen and tissue factor are exposed, and circulat ing platelets adhere via von Willebrand factor and undergo a change in shape with the accompanying release of ADP. Local platelet aggregation is stimulated by ADP, with the ultimate formation of the primary platelet plug. The local accumulation of fibrin and platelets is known as a hernostatic plug. The fibrin clot that then forms is consolidated by the action of platelet contractile proteins.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3dee50a5768e9f84b04d83edc9f79230",
+    "text": "Platelet disorders are either quantitative (thrornbocytopenia or thrombocytosis) or qualitative (thrombocytopathy). Thrombo cytopenia is one of the most common bleeding disorders of animals. In general, platelet counts must fall to <30,000/µL before the risk of hemorrhage increases. Consumption,destruction,orsequestration of platelets causes thrornbocytopenia associated with increased production by the bone marrow. Consumptive thrombocytope nia occurs with massive hemorrhage or with disseminated intravascular coagulation, secondary to a variety of diseases. Destruc tion occurs in immune-mediated thrombocy topenia, in which platelets become coated with antiplatelet antibodies and are removed from the circulation by the fixed phagocyte system. Excessive sequestration of platelets by an enlarged spleen (hypersplenism) may occur in conditions such as myeloprolifera tive diseases.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "cc2ffe6e4c1460ebe1f954b95001fbb7",
+    "text": "Decreased production of platelets in the marrow may be caused by drugs, toxins, or by primary marrow disorders such as aplasia, fibrosis, or hematopoietic malignancy. In primary marrow disorders, more than one hematopoietic cell line is often decreased, resulting in pancytopenia.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7ed2f80159e6c149651033d2edc4a337",
+    "text": "Thrombocytosis is rare and often idiopathic. It may be associated with primary marrow disease such as in megakaryocytic leukemia. It is often associated with chronic blood loss and iron deficiency because of increased platelet production in the marrow reacting to continued consumption and loss.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ad171a24813d279e54e67d8c8f821f2d",
+    "text": "Thrombocytopathies comprise a poorly defined group of diseases in which platelet numbers are normal but their function is impaired. Von Willebrand disease is characterized primarily by a defect in platelet adhesion to the endothelium. The platelets themselves are normal. Other hereditary disorders of platelet function have been described but are relatively rare. Probably the most common platelet function defect is the irreversible inhibition of thromboxane (which is necessary for platelet aggregation) caused by aspirin administration.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "410cd0009afd0b692862370349493133"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "958d6512089eb7fd4e6bb636cf20bfe0",
+    "text": "ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "d044cb0f6d605c1913ddeeebcf04a712"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d4dd112ab95a0fe34eaefd9bdc9858b6",
+    "text": "Anemia is defined as an absolute decrease in the red cell mass as measured by RBC count, hemoglobin concentration, and/or",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "8cf06af1ac9c4d36e099a38c0b0d40b8",
+    "text": "PCV. It can develop from loss, destruction, or lack of production of RBCs. Anemia is classified as regenerative or nonregenerative.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 7,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "218f9e6b02300001265419eff7c367b9",
+    "text": "8",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "7b36863804020c57c94c3125d1d60165",
+    "text": "ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a935bd4c3824cf5dee8b1d9f4f3e4ec9",
+    "text": "With regenerative anemia, the bone marrow responds appropriately to the decreased red cell mass by increasing RBC production and releasing reticulocytes. With nonregenera tive anemia, the bone marrow responds inadequately to the increased need for RBCs. Anemia caused by hemorrhage or hemolysis is typically regenerative. Anemia caused by decreased erythropoietin or an abnormality in the bone marrow is nonregenerative.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "487b76feb16e369a0e1f428d775bed96",
+    "text": "Clinical Findings: Clinical signs in anemic animals depend on the degree of anemia, the duration ( acute or chronic), and the underlying cause. Acute anemia can result in shock and even death if more than a third of the blood volun1e is lost rapidly and not replaced. In acute blood loss, the animal usually presents with tachycardia, pale mucous membranes, bounding or weak peripheral pulses, and hypotension. The cause of the blood loss may be overt, eg, traun1a. If no evidence of external bleeding is found, a source of internal or occult blood loss must be sought, eg, a ruptured splenic tunlor, other neoplasia, coagulopathy, GI ulceration, or parasites. If hemolysis is present, the animal may be icteric. Animals with chronic anemia have had time to accommodate, and their clinical presenta tion is usually more indolent with vague signs oflethargy, weakness, and anorexia. These animals may have sinlilar physical examination findings such as pale mucous membranes and weak peripheral pulses. The lack of expected clinical signs may alert the clinician to the time frame involved. Splenomegaly, abdominal distention, and/or heart murmur may be present, depending on the underlying C<J:use of anemia",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7ec1e4830a7a87e753893c815db8865a",
+    "text": "Diagnosis: A complete history is an important part of the evaluation of an anemic animal. Questions might include duration of clinical signs, history of exposure to toxins ( eg, rodenticides, heavy metals, toxic plants), drug treatments, vaccinations, travel history, and any prior illnesses.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "c4158563d5024fd38b90a1b110d5c768",
+    "text": "A CBC, including a platelet and a reticulocyte count, will provide information on the severity of anemia and degree of bone marrow response, and also allow for evaluation of other cell lines. A blood smear should be evaluated for abnormalities in RBC morphology or size and for RBC parasites. The RBC indices (measures of size and hemoglobin concentration) are",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "477fc5f4f3d22aebba3651700e6f9b40",
+    "text": "calculated by automated cell counters calibrated for the species in question. RBC size is expressed by the mean corpuscular volume (MCV) in femtoliters and can reflect the degree of regeneration. Macrocytosis (an increase in the MCV) usually correlates with a regenerative anemia Macrocytosis can be a heritable condition in Poodles without anemia and may be seen in anemic cats infected with feline leukemia virus. Microcytosis (a decrease in the MCV) is the hallmark of iron-deficiency anemia The hemoglobin concentration of each RBC, measured in g/dL, is defined as the mean corpuscular hemoglobin concentration (MCHC). Terms used for description of abnormalities with MCHC include normochromia and hypochromia Abnor malities in RBC morphology, such as basophilic stippling, can indicate lead intoxication. Heinz body formation indicates oxidative iltjury to the RBCs, secondary to toxin exposure ( see TABLE 1 ). Cats are more susceptible to Heinz body formation than other species, and cats without anemia can have a small number of Heinz bodies. The presence of schistocytes or spherocytes may also help identify the pathophysiology associated with the cause of anemia.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "3d1c83c660fbc540fad00cda5c05f2d8",
+    "text": "The reticulocyte count is usually reported as a percent of the RBC mass. This value should be corrected for the degree of anemia to evaluate the degree of regeneration. An absolute reticulocyte count (measured by RBCs/µL x reticulocyte percentage) of >50,000/µL in cats or >60,000/µL in dogs is considered regenerative. To correct the percent reticulocytes, the formula ( see below) can be applied. A corrected reticulocyte percent > 1 % indicates regeneration in dogs and cats. After acute blood loss or hemolytic crisis, reticulocyto sis usually takes 3-4 days to become evident.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "e603436d517422fdc7f7c21e40238246",
+    "text": "A serum chemistry panel and urinalysis evaluate organ function. If GI blood loss is suspected, an examination of the feces for occult blood and parasites can be useful. Radiographs can help identify occult disease, such as a penny (zinc toxicity) in the stomach of a puppy with hemolytic anemia. Bruising or bleeding may be signs of a coagulopathy and indicate the need for a coagulation profile. Presence of petechiae or ecchymotic hemorrhage suggest significant thrombocytopenia or thrombocytopathy. If hemolytic disease is suspected, blood can be evaluated for autoagglutination, or a direct Coombs' test might be indicated. A test for autoagglutination can be done by placing a",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "f493e45e200d716a9614f4e1ab631db7",
+    "text": ".",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "5156e76ffd57599018739b7ee7522cde",
+    "text": ".",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "45f01162241b166e9f75c7bd27fccb1f",
+    "text": "PCV of the patient",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "4e2b963f43f50c8be1eb9c1ffd64722c",
+    "text": "corrected ret1culocyte % = ( observed ret1culocyte %) x - -�-- ---",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b8b2d8c74812f241043e1c65ea53b416",
+    "text": "normal PCV for that species",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 8,
+      "filename": "n.pdf",
+      "parent_id": "958d6512089eb7fd4e6bb636cf20bfe0"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "45532bc7db4dc71e100c4ad48c7a4830",
+    "text": "ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "8f5ead96a1d10b532a719e3ec6a05766",
+    "text": "lr�:1111 TOXIC CAUSES OF ANEMIA ",
+    "metadata": {
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "c84494fd477d4a2732f19e3221c88176",
+    "text": "TOXIC CAUSES OF ANEMIA",
+    "metadata": {
+      "is_extracted": "partial",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "b986c2c5cb7cc1467b67b31b7fae16bb",
+    "text": "Pathogenic Mechanism Drugs Oxidation Acetaminophen, benzocaine, dapsone, nitrofurans, prirnaquine, propofol, quinacrine Blood loss Aspirin, naproxen Inunune- Cephalosporins, levamisole, mediated penicillin, propylthiouracil, hemolysis sulfonamides Hemolysis Fenbendazole, heparin Decreased Amphotericin, azidothymi- marrow dine, cephalosporins, production chloramphenicol, estrogen, fenbendazole, griseofulvin, meclofenamic acid, pheno- barbital, phenothiazine, phenylbutazone, propylthio- uracil, quinidine, recombinant human erythropoietin, sulfona- mides, thiacetarsamide Plants, Toxins, Heavy Foods Chemicals Metals Fava beans, Crude oil, Copper, oak, onions, naphthalene zinc propylene glycol, red maple Bracken fem, Dicoumarol sweet clover Pirimicarb lndole Lead, selenium Bracken fem Benzene, Lead trichloro ethylene",
+    "metadata": {
+      "is_extracted": "true",
+      "text_as_html": "<table><thead><tr><th>Pathogenic Mechanism</th><th>Drugs</th><th>Plants, Foods</th><th>Toxins, Chemicals</th><th>Heavy Metals</th></tr></thead><tbody><tr><td>Oxidation</td><td>Acetaminophen, benzocaine, dapsone, nitrofurans, primaquine, propofol, quinacrine</td><td>Favabeans, oak, onions, propylene glycol, red maple</td><td>Crude oil, naphthalene</td><td>Copper, zinc</td></tr><tr><td>Blood loss</td><td>Aspirin, naproxen</td><td>Bracken fern, sweet clover</td><td>Dicoumarol</td><td></td></tr><tr><td>Immune- mediated hemolysis</td><td>Cephalosporins, levamisole, penicillin, propylthiouracil, sulfonamides</td><td></td><td>Pirimicarb</td><td></td></tr><tr><td>Hemolysis</td><td>Fenbendazole, heparin</td><td></td><td>Indole</td><td>Lead, selenium</td></tr><tr><td>Decreased marrow production</td><td>Amphotericin, azidothymi- dine, cephalosporins, chloramphenicol, estrogen, fenbendazole, griseofulvin, meclofenamic acid, pheno- barbital, phenothiazine, phenylbutazone, propylthio- uracil, quinidine, recombinant human erythropoietin, sulfona- mides, thiacetarsamide</td><td>Bracken fern</td><td>Benzene, trichloro ethylene</td><td>Lead</td></tr></tbody></table>",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "c84494fd477d4a2732f19e3221c88176"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "f53e899ccf5bf59de3cefd7fdd8419d4",
+    "text": "9",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "45dcdec7b18400bfd9b007e7cd80e09e",
+    "text": "drop of saline on a slide with a fresh drop of the animal's blood; the slide should be gently rotated to mix the drops together, then evaluated grossly and microscopically for macro- and microagglutination. If auto agglutination is present, there is no need to perform a Coombs' test. Serology or PCR for infectious agents such as feline leukemia virus, Ehrlichia, equine infectious anemia virus, and Babesia may also help define the cause of anemia (see TABLE 2).",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "f53e899ccf5bf59de3cefd7fdd8419d4"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7778d5a5b86655eb7450e569b871c263",
+    "text": "Bone marrow evaluation by aspiration and/or biopsy (seep 14) is indicated in any animal with an unexplained, non regenerative anemia. If the CBC reveals a decrease in more than one cell line, possibly indicating hypoplastic marrow, a biopsy would be indicated along with an aspirate. Biopsies and aspirates are complementary: biopsies are better to evaluate the architecture and degree of cellularity of the marrow, and aspirates allow for better evaluation of cellular morphology. Aspirates also allow for an evaluation of orderly maturation of the red and white blood cell lines, the ratio ofmyeloid to erythroid precursors (M:E ratio), and the number of platelet precursors. Iron stores can also be evaluated by Prussian blue staining. An M:E ratio of< 1 indicates that red cell production is greater than white cell production; with an M:E ratio > 1, the opposite is likely. The",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "f53e899ccf5bf59de3cefd7fdd8419d4"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a193d7ad10a5025368084ec76346cde9",
+    "text": "M:E ratio is always interpreted in light of a recent CBC, because changes in the ratio could also be due to suppression of one cell line compared with the other.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "f53e899ccf5bf59de3cefd7fdd8419d4"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "99560ca49c16933bf2787306b3a29433",
+    "text": "REGENERATIVE ANEMIAS",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "f53e899ccf5bf59de3cefd7fdd8419d4"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "4c2b14503d30203b7777a3fb54d011ca",
+    "text": "BLOOD LOSS ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "f53e899ccf5bf59de3cefd7fdd8419d4"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "05899d45ea87b48b8d8b50e79ae13872",
+    "text": "Acute blood loss can lead to shock and even death if >30%--40% of blood is lost and the hypovolemia that develops is not treated aggressively with IV fluids or compatible blood (seep 17), or both. Causes of acute loss can be known ( eg, trauma, surgery) or occult. Coagulopathies, bleeding tumors, gastric ulceration, and external or internal parasites should be excluded as causes. GI parasites, such as Haemonchus in ruminants and hookworms in dogs, can lead to severe blood loss, especially in young animals. Low-grade, chronic blood loss eventually results in iron-deficiency anemia, although some degree of reticulocytosis may persist even after iron stores become depleted. The hallmark of an iron-deficiency anemia is microcytic, hypochromic anemia. This chronic blood loss can be due to some type of parasitism in young animals ( eg, fleas, lice, intestinal parasitism), but in older animals, bleeding from GI ulcers or tumors is more common.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 9,
+      "filename": "n.pdf",
+      "parent_id": "4c2b14503d30203b7777a3fb54d011ca"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "fc73a231dc9220232602bae9895dc7b1",
+    "text": "10",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "325cd38caa537b4c2807bb2634f00d0f",
+    "text": "ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "b49dbed041cb2460aff3c5fe0cab2444",
+    "text": "l�lllll INFECTIOUS CAUSES OF ANEMIA ",
+    "metadata": {
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1b62b2f461aaa0ef033c0e85013d4ee2",
+    "text": "INFECTIOUS CAUSES OF ANEMIA",
+    "metadata": {
+      "is_extracted": "partial",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Table",
+    "element_id": "ada7fa8b0555822344737b6884294a9d",
+    "text": "Infectious Agent Species Affected Hemolytic Marrow Affected BACTERIA Clostridium perfringens A Cattle, sheep Yes No Clostridium Cattle, she�p Yes No haemolyticum Leptospira Cattle, pigs, sheep Yes No interrogans Mycoplasma spp Cats ± Rarely H aemobartonella Cattle, cats ± No spp VIRUSES Equine infectious Horses ± Rarely anemia virus Feline leukemia Cats ± Yes virus Feline immuno- Cats No Yes deficiency virus RICKETISIA Mycoplasma spp Cattle, goats, llamas, Yes No pigs, sheep• (piglets only) Anaplasma spp Cattle, goats, sheep Yes No Ehrlichia spp Dogs Yes Yes PROTOZOA Babesiaspp Cattle, cats, dogs, Yes No horses, sheep Theileria sppb Cattle, goats, sheep ± No Cytaua:zoon spp Cats No Yes Trypanosoma spp Cattle, horses, pigs Yes No Sarcocystis cruzi Cattle Yes No",
+    "metadata": {
+      "is_extracted": "partial",
+      "text_as_html": "<table><thead></thead><tbody><tr><td rowspan=\"2\">—— Infectious Agent</td><td>Species Affected</td><td>Hemolytic</td><td>Marrow Affected</td></tr><tr><td colspan=\"3\">BACTERIA</td></tr><tr><td>Clostridium perfringens A</td><td>Cattle, sheep</td><td>Yes</td><td>No</td></tr><tr><td>Clostridium haemolyticum</td><td>Cattle, sheep</td><td>Yes</td><td>No</td></tr><tr><td>Leptospira interrogans</td><td>Cattle, pigs, sheep</td><td>Yes</td><td>No</td></tr><tr><td>Mycoplasma spp</td><td>Cats</td><td></td><td>Rarely</td></tr><tr><td>Haemobartonella spp</td><td>Cattle, cats</td><td>3</td><td>No</td></tr><tr><td colspan=\"4\">VIRUSES</td></tr><tr><td>Equine infectious anemia virus</td><td>Horses</td><td></td><td>Rarely</td></tr><tr><td>Feline leukemia virus</td><td>Cats</td><td></td><td>Yes</td></tr><tr><td>Feline immuno- deficiency virus</td><td>Cats</td><td>No</td><td>Yes</td></tr><tr><td colspan=\"4\">RICKETTSIA</td></tr><tr><td>Mycoplasma spp</td><td>Cattle, goats, llamas, pigs, sheep?®</td><td>Yes (piglets only)</td><td>No</td></tr><tr><td>Anaplasma spp</td><td>Cattle, goats, sheep</td><td>Yes</td><td>No</td></tr><tr><td rowspan=\"2\">Ehrlichia spp</td><td>Dogs</td><td>Yes</td><td>Yes</td></tr><tr><td colspan=\"3\">PROTOZOA</td></tr><tr><td>Babesia spp</td><td>Cattle, cats, dogs, horses, sheep</td><td>Yes</td><td>No</td></tr><tr><td>Theileria spp®</td><td>Cattle, goats, sheep</td><td></td><td>No</td></tr><tr><td>Cytauxzoon Spp</td><td>Cats</td><td>No</td><td>Yes</td></tr><tr><td>Trypanosoma spp</td><td>Cattle, horses, pigs</td><td>Yes</td><td>No</td></tr><tr><td>Sarcocystis cruzi</td><td>Cattle</td><td>Yes</td><td>No</td></tr></tbody></table>",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf",
+      "parent_id": "1b62b2f461aaa0ef033c0e85013d4ee2"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "d91e401424cbc897e6b9f8e100d73771",
+    "text": "a In adults, only clinically relevant in splenectomized or ciitically ill animals.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "90f552b62d2b5ea1be4d7d09c5858f4b",
+    "text": "b Pathogenic species of Theileria are found in Africa, the Mediterranean, the Middle East, Asia, and Europe. Species found in North America are nonpathogenic.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "d0edf4a2fc8ca88a581286004fba729f",
+    "text": "HEMOLYTIC ANEMIA",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a6c956faab71737f28c34d37103a9b84",
+    "text": "Hemolytic anemias are typically regenera tive and result from lysis of RBCs in either the intra-or extravascular space. Intravascu lar hemolysis results in hemoglobinemia and hemoglobinuria, whereas extravascular hemolysis does not. Both types ofhemolysis can result in icterus. In dogs, the most common cause of hemolytic anemia is",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf",
+      "parent_id": "d0edf4a2fc8ca88a581286004fba729f"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "ce0a7378244441e487c86366ebf6ae3c",
+    "text": "immune mediated (6001<>-75%), although toxins, RBC trauma, infections, and RBC membrane defects can also cause hemolysis.",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf",
+      "parent_id": "d0edf4a2fc8ca88a581286004fba729f"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1162ecacd918b8cae4b9977538fb4af0",
+    "text": "Immune-mediated Hemolytic",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "7ec7ad731240e88e45a13a625066e24f",
+    "text": "Anemia: Immune-mediated hemolytic anemia (IMHA, see p 826) can be primary or secondary to neoplasia, infectious agents, drugs, or vaccinations. In IMHA, the immune system no longer recognizes RBCs",
+    "metadata": {
+      "is_extracted": "true",
+      "filetype": "application/pdf",
+      "languages": [
+        "eng"
+      ],
+      "page_number": 10,
+      "filename": "n.pdf",
+      "parent_id": "1162ecacd918b8cae4b9977538fb4af0"
+    }
+  }
+]

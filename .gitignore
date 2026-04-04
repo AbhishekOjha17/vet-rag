@@ -1,0 +1,8 @@
+.env
+yaml.config
+config.yaml
+discarded/
+dis/
+split_pdf/
+testing-checkers/
+venv/
