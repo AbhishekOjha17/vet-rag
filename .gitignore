@@ -6,3 +6,5 @@ dis/
 split_pdf/
 testing-checkers/
 venv/
+secrets.toml
+finalapp-deepseek.py
