@@ -1,10 +1,14 @@
 .env
 yaml.config
 config.yaml
+secrets.toml
+finalapp-deepseek.py
+
 discarded/
 dis/
 split_pdf/
 testing-checkers/
 venv/
-secrets.toml
-finalapp-deepseek.py
+
+__pycache__/
+*.pyc
